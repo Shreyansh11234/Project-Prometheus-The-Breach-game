@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Summer Engine local-only state
+.summer/local/
+
+# Exported games
+export_presets.cfg
+*.exe
+*.zip
+
+# GDCEF Heavy Binaries
+addons/gdcef/cef_artifacts/
